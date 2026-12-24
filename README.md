@@ -1,28 +1,34 @@
-
-# About the BU.520.650 Data Visualization Course - In-Person Version
+# BU.520.650 Data Visualization: In Person
 
 **School:** Johns Hopkins Carey Business School
 
-**Location:** Washington DC
+**Location:** Washington, DC
 
 **Instructor:** [Dr. Mohammad Ali Alamdar Yazdi](https://carey.jhu.edu/faculty/faculty-directory/mohammad-ali-alamdar-yazdi-phd) (yazdi@jhu.edu)
 
-**Students:** 
-- Fall 2024: Total of 252 MS Students
-- Summer 2024: Total of 203 MS Students
-- Summer 2023: Total of 205 MS Students
+**Students:** Master's students
 
-**Projects:** Total of 283 Projects, including 52 from Summer 2026 (Teams 240–298) and 63 from Fall 2025 (Teams 169–239)
+**Format:** In person/Zoom
 
-**Format:** In-Person/Zoom
+**Duration:** 8 weeks
 
-**Duration:** 8 Weeks
-
-**Units:** 2 Credits
+**Units:** 2 credits
 
 **Course Description:** This project-based course prepares students to make informed decisions based on data using descriptive-analytical techniques. Students will view examples from real-world business cases in which data visualization helps the decision makers to visualize, discover, and decode the hidden information from within the data, and to exploit such information for making educated decisions. We will use Tableau to import, clean, transform, analyze, visualize, and present data. As the course progresses, students will learn to work with Tableau features such as data connectors, data blending, data preparation, interactive dashboards, and calculations and functions. During the eight weeks of the course, students will collaborate with each other in small teams to analyze real-world datasets as well as design, build, and deliver interactive visualizations and dashboards.
 
-# Students Tableau Projects
+## Students and Projects by Semester
+
+| Semester | Students | Projects listed |
+|---|---:|---:|
+| Summer 2026 | 118 | 52 |
+| Fall 2025 | 214 | 63 |
+| Summer 2025 | 105 | 21 |
+| Fall 2024 | 251 | 49 |
+| Summer 2024 | 194 | 43 |
+| Summer 2023 | 194 | 44 |
+| **Total** | **1,076** | **272** |
+
+# Student Tableau Projects
 
  **Air Quality & Environment**
 - [Team 1	World Air Quality Index by City and Coordinates Part 1](https://public.tableau.com/app/profile/jianyu.wang4565/viz/Team1DVFinalProjectDashboard1/Dashboard1?publish=yes), 
