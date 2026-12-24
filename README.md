@@ -12,7 +12,7 @@
 - Summer 2024: Total of 203 MS Students
 - Summer 2023: Total of 205 MS Students
 
-**Projects:** Total of 168 Projects
+**Projects:** Total of 283 Projects, including 52 from Summer 2026 (Teams 240–298) and 63 from Fall 2025 (Teams 169–239)
 
 **Format:** In-Person/Zoom
 
@@ -35,6 +35,12 @@
 - [Team 69 Air Quality Part 1](https://public.tableau.com/views/finalproject2_17215718847560/Dashboard_RuipengCao?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), [Part 2](https://public.tableau.com/views/finalproject3_17215720747140/Dashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link), [Part 3](https://public.tableau.com/views/finalproject4_17215721511740/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - [Team 92 Air Quality Time Series Data](https://public.tableau.com/app/profile/yibo.lei/viz/FinalProject_17213555207730/Dashboard1)
 - [Team 165 How green is your neighbourhood?](https://public.tableau.com/app/profile/ziyao.wang7216/viz/CO2EmissionReport_17293509489080/CO2EmissionReport?publish=yes)
+- [Can EVs Solve the World's Emissions Issue?](https://public.tableau.com/views/EmissionsandEVs_17663564679000/Opening_DB)
+- [Global Overview of Observed Crocodiles](https://public.tableau.com/views/GroupprojectFinalVersion-_17662047201130/FirstOne)
+- [Team 201 Global Disaster Analysis](https://public.tableau.com/shared/8CHKSWJYR)
+- [Team 202 Global Disaster Impacts and Response Performance](https://public.tableau.com/views/Dv_group_project_17663693243740/GlobalDisasterImpactsandResponsePerformance)
+- [Team 231 Real Pollutant Measurements vs. Sensor Measurements in Milan](https://public.tableau.com/views/finalversion_17660124483080/frontpage)
+- [Team 283 Global Climate Events, 2020–2025](https://public.tableau.com/views/Completed_17838970816030/Overview)
 
 **Education & University Rankings**
 - [Team 10 Students Exam Scores: Extended Dataset](https://public.tableau.com/views/Exam_Score_Team10/DetailsofExamPerformance?:language=zh-CN&:display_count=n&:origin=viz_share_link)
@@ -47,6 +53,7 @@
 - [Team 125 US Unemployment and Education Level](https://public.tableau.com/views/USUnemploymentEducationLevel/USUnemploymentEducationLevel?:language=zh-CN&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - [Team 148 US Education, Income, and Unemployment](https://public.tableau.com/app/profile/chung.hon.ng/viz/USEducationIncomeandUnemployment/Story1)
 - [Team 160 University Ranking Analysis](https://public.tableau.com/shared/Z7TPT283J?:display_count=n&:origin=viz_share_link)
+- [Team 260 School Closures During COVID-19](https://public.tableau.com/views/SchoolClosuresDuringCovid/Overview)
 
 **Crime & Safety**
 - [Team 23 Crime Data from 2020 to Present](https://public.tableau.com/app/profile/yuchun.wu1352/viz/DV7_3Team_23/Team23Story)
@@ -63,6 +70,11 @@
 - [Team 137 Crimes of Marijuana in Columbia](https://public.tableau.com/app/profile/yuming.liu4202/viz/137grouptableau-biaoti/Intro?publish=yes)
 - [Team 142 Crash Report Analytics](https://public.tableau.com/app/profile/xinyi.zheng1134/viz/FinalProject1_17294459640510/Final?publish=yes)
 - **[Team 151 Crash Analysis in Maryland](https://public.tableau.com/views/Team151CrashanalysisinMaryland_17292085871930/CoverPage?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+- [Team 212 Gun Violence in the United States, 2014–2018](https://public.tableau.com/views/project_17662579067480/Story1)
+- [Team 257 Baltimore Crime, 2012–2017](https://public.tableau.com/views/BaltimoreCrime2012-2017_Team257_17845083932990/1_CrimeOverview)
+- [Team 261 Global Terrorism Risk Analysis](https://public.tableau.com/views/GlobalTerrorismRiskAnalysisPresentationZhonghuanTangQianliZhao/Dashboard1-AttackOutcomes)
+- [Team 265 Frontline Risk: Ukraine Conflict Intelligence, 2018–2023](https://public.tableau.com/views/FrontlineRiskUkraineConflictIntelligence2/FrontlineBriefing)
+- [Team 267 U.S. Traffic Accidents, 2016–2022](https://public.tableau.com/views/Team267-Finalproject/overview)
 
 
 **Movies, TV Shows & Video Games**
@@ -75,12 +87,35 @@
 - **[Team 97 Video Game Sales](https://public.tableau.com/app/profile/yexi.shen/viz/VideoGameSalesAnalysis_17216144962440/VideoGameSales#1)**
 - **[Team 100 Netflix Movies and TV shows](https://public.tableau.com/views/NetflixVisulization_Team100/NetflixVisualizationDashboard?:language=zh-CN&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 - [Team 143 Movie Popularity Analysis](https://public.tableau.com/views/Group143/MoviePopularityAnalysis?:language=zh-CN&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- [Team 169 Netflix User Analytics](https://public.tableau.com/views/Netflix_User_Data_Analytics_2025/HOMEPAGE)
+- [Team 172 Video Game Sales by Platform](https://public.tableau.com/views/VideoGames_17663591871080/ThePlatformdashboard)
+- [Team 177 Netflix Content and User Analytics](https://public.tableau.com/views/DVproject_3_17663767740930/Homepage)
+- [Team 180 Steam Game Analysis](https://public.tableau.com/views/group_work_Z/Story1)
+- [Team 206 Movie Analysis: Revenue, Budgets, and Ratings](https://public.tableau.com/shared/K686Z563Y)
+- [Team 213 Evolution of Games](https://public.tableau.com/views/DataVisualizationThomasTsaiYuzhengGengGuanyangGao/MainDashboard)
+- [Team 226 Game On: 15 Years of Global Gaming Market Evolution](https://public.tableau.com/views/VideoGameSalesEngagement_Group226/Cover)
+- [Team 238 Disney Movies: Genres, Decades, and Revenue](https://public.tableau.com/views/Final_Project_Disney_Movie/Dashboard1)
+- [Team 244 Global Video Game Sales](https://public.tableau.com/views/DV_Final_Project_Tianyi_Ziwen/Homepage)
+- [Team 247 How Does Original Language Influence Movie Success?](https://public.tableau.com/views/Finalprojectcopy_17844182256400/LanguageDashboard)
+- [Team 256 What Makes a Successful Movie?](https://public.tableau.com/views/WhatMakesaSuccessfulMovie_17844079719410/Story1)
+- [Team 272 Global Gaming and Esports, 2010–2025](https://public.tableau.com/views/DataVisualization_GlobalGamingEsports_Team272/00Home)
+- [Team 276 Netflix Content: Growth, Distribution, and Characteristics](https://public.tableau.com/views/1_17835199443980/Story1)
+- [Team 286 Netflix Content Additions, 2008–2021](https://public.tableau.com/views/Netflixstorybook/Page1)
+- [Team 289 Game Market Insights: Lifecycle, Discounts, Regional Pricing, and Revenue](https://public.tableau.com/views/GameMarketInsightsLifecycleDiscountsRegionalPricingandRevenue/Dashboard2)
+- [Team 293 Video Game Industry Analysis, 1990–2023](https://public.tableau.com/views/VideoGameIndustryAnalysis_17843168944270/Overview)
 
 **Health & Medical**
 - [Team 7	Diabetes Prediction](https://public.tableau.com/shared/XNDWHKJ7Z?:display_count=n&:origin=viz_share_link)
 - [Team 22 Personal Key Indicator of Heart Disease](https://public.tableau.com/views/Group_22_Final_Project/DiseaseRelatedHealthCondition?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)
 - [Team 85 Medical Costs Personal Data](https://public.tableau.com/app/profile/qi.xie3649/viz/finalproject85/InsuranceChargeFactorAnalysis?publish=yes)
 - [Team 106 Global Health and Population](https://public.tableau.com/shared/P5H98K8G3?:display_count=n&:origin=viz_share_link)
+- [Team 179 Heart Disease: Clinical Indicators and Risk](https://public.tableau.com/shared/9K7F734CD)
+- [Team 215 Sleep Health and Lifestyle](https://public.tableau.com/views/SleepHealthandLifestyle_Group215/SleepHealthandLifestyle)
+- [Team 262 US Healthcare and Insurance Premiums](https://public.tableau.com/views/DataVisualization-USHealthcareTeam262/Nav-AgePremium)
+- [Team 275 Three Decades of Change: Global Causes of Death, 1990–2019](https://public.tableau.com/views/TEMP_1nh5ovi12jjmt81848xi50wq1gty/GlobalCausesofDeath)
+- [Team 290 Global Causes of Death, 1990–2019](https://public.tableau.com/views/Causeofdeathglobally-finalversion_6/overall)
+- [Team 296 Student Sleep, Screen Time, and Mental Health](https://public.tableau.com/shared/HSQYMNQ9Z)
+- [Team 298 Global Health Evolution: Causes of Death, 1990–2019](https://public.tableau.com/views/finalproject_17843218277920/Dashboard2)
 
 
 **Aviation & Flight Data**
@@ -90,6 +125,7 @@
 - [Team 126 Flight Price Prediction](https://public.tableau.com/app/profile/sitong.zhou2895/viz/FlightPricePrediction--Team126/Story1?publish=yes)
 - [Team 146 India Domestic Airlines: Price Analysis](https://public.tableau.com/app/profile/zizhen.wang/viz/Projectfinal_17294726554640/3?publish=yes)
 - [Team 157 Indian Aviation Market Analysis](https://public.tableau.com/views/Team157-IndianAviationMarketAnalysis/Story1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- [Team 253 NYC Flight Delay Analysis](https://public.tableau.com/shared/KYC9NMP8P)
 
 **E-Commerce & Online Sales**
 - [Team 9	E-Commerce Sales Dataset](https://public.tableau.com/views/Team9_16903057124830/AnalyzeAmazonE-CommerceinIndia?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)
@@ -99,6 +135,21 @@
 - [Team 90 Amazon Product Dataset 2020](https://public.tableau.com/views/finalproject_17205754954840/AmazonProductStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - [Team 127 E-Commerce Analysis](https://public.tableau.com/app/profile/zhifeng.yu4027/viz/e-commerceanalysis_17294796250090/Story?publish=yes)
 - [Team 161 E-Commerce Transaction Analysis](https://public.tableau.com/app/profile/yandong.zhang7772/viz/Team161E-CommerceTransactionAnalysis/Overview?publish=yes)
+- [Team 188 Superstore Sales Intelligence Dashboard](https://public.tableau.com/views/Superstore188_final_17660896657140/ExecutiveOverview)
+- [Team 210 Sales Performance by State, City, and Product](https://public.tableau.com/views/DVfinalgroupproject/1_1)
+- [Team 214 Online Sales in the USA](https://public.tableau.com/views/ONLINESALEUSA-Group214/1_Overview)
+- [Team 216 Superstore Sales Analysis](https://public.tableau.com/views/Project-Final_17663340976970/SuperstoreSalesAnalysis)
+- [Team 217 Amazon's Electronic Product Sales and User Feedback](https://public.tableau.com/views/DataVisualizationBy-SihanTangWeiboHuangXinhaoYang/PanoramicAnalysisofAmazonsElectronicProductSalesandUserFeedback)
+- [Team 222 Superstore Discovery](https://public.tableau.com/views/Superstorediscovery/Startpage)
+- [Team 224 Google Product Sales Analysis](https://public.tableau.com/views/Team224GoogleProductSalesAnalysis/GoogleProductSalesAnalysis)
+- [Team 233 Apple Retail Analysis](https://public.tableau.com/views/AppleRetailAnalysis/Story1)
+- [Team 236 Sales Performance Analytics](https://public.tableau.com/views/Data-Vizproject/Story1)
+- [Team 239 Sales Analysis by Product, Region, and Season](https://public.tableau.com/views/SaleAnalysisGroup239/Product)
+- [Team 242 Online Sales in the USA](https://public.tableau.com/shared/NYF7GJ6T7)
+- [Team 269 Is Olist's Growth Sustainable? A Data Story in Five Acts](https://datavisualizationfinalproject.rongzegao.com/)
+- [Team 273 Global E-Commerce Performance, 2021–2024](https://public.tableau.com/shared/HQ72Z7FQ4)
+- [Team 292 Amazon India Sales Performance, March–June 2022](https://public.tableau.com/views/AmazonSalesPerformanceDashboard_17845018080780/Home)
+- [Team 295 Where Does the Profit Go? Global Skincare E-Commerce](https://public.tableau.com/views/FinalProject_BoyuZhang_YufeiSuo/Dashboard)
 
 **Employment & Salaries**
 - **[Team 40 Data Science Salaries 2023](https://public.tableau.com/views/Project_Group40/DataScienceJobsSalaries?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)**
@@ -107,6 +158,9 @@
 - [Team 96 HR Analytics: Job Change of Data Scientists](https://public.tableau.com/app/profile/jinny.zhou/viz/HR_Project_96/Dashboard?publish=yes)
 - **[Team 129 Global Salary](https://public.tableau.com/app/profile/zhang.zhongshi/viz/Team129projectfinal/Start?publish=yes)**
 - [Team 162 Human Resource Overview](https://public.tableau.com/app/profile/siru.he/viz/Final_project_edition1/BasicInformationPage?publish=yes)
+- [AI Job Market Analysis](https://public.tableau.com/views/dvfinal_AIJobMarketAnalysis/AIJobMarketAnalysis)
+- [Team 266 IBM HR Attrition: Who Is Leaving and Why](https://public.tableau.com/views/IBMHRAttritionAnalysisWhoIsLeavingWhy/Dashboard1)
+- [Team 284 The AI Impact on the Workforce](https://public.tableau.com/views/Team284-AIHiring/HomePage)
 
 
 **Finance & Banking**
@@ -118,6 +172,11 @@
 - **[Team 156 Credit Risk Analysis](https://public.tableau.com/app/profile/xiaochang.chen/viz/CreditRiskAnalysisGroup156/Overview?publish=yes)**
 - [Team 158 Marketing Campaigns in Portuguese Bank](https://public.tableau.com/app/profile/ziming.huang3421/viz/DataProject_17281013527890/Story1?publish=yes)
 - [Team 164 Credit Card Data Analysis](https://public.tableau.com/app/profile/wenze.zhao/viz/Prediction2_17294363621230/CreditCardDefaultAnalysis?publish=yes)
+- [Team 199 Identifying High-Risk Loan Patterns](https://public.tableau.com/views/Project_account_risk/Story1)
+- [Team 235 Understanding Stock Market Behavior](https://public.tableau.com/views/Finalproject_17663113447820/UnderstandingStockMarketBehaviorThroughDataVisualization)
+- [Team 243 From Credit Use to Financial Stress: Credit Card Default Behavior](https://public.tableau.com/views/DataVisualization-FromCreditUsetoFinancialStress/Story1)
+- [Team 246 Startup Investment Patterns: Trends, Industries, Locations, and Outcomes](https://public.tableau.com/views/Finalproject_StartupInvestmentPatternsTrendsIndustriesLocationsandOutcomes/Dashboard1-FundingTrends)
+- [Team 264 What Makes a Kickstarter Project Succeed?](https://public.tableau.com/views/Group264-WhatMakesaKickstarterProjectSucceed/Story1)
 
 **Real Estate & Housing**
 - [Team 4	New York City Airbnb Open Data](https://public.tableau.com/shared/T9Q9XYKW5?:display_count=n&:origin=viz_share_link)
@@ -130,6 +189,12 @@
 - [Team 81 Airbnb Listing Data](https://public.tableau.com/app/profile/qin.lin4970/viz/Finalproject3_17215852133800/RT-Overview?publish=yes)
 - [Team 95 Airbnb Cleaned Europe Dataset](https://public.tableau.com/app/profile/yanan.chi/viz/DVG95groupproject-Airbnb/Story1#1)
 - [Team 138 Real Estate Market in India's Major Cities](https://public.tableau.com/app/profile/yihong.qin/viz/Group138FinalProject/Home?publish=yes)
+- [Team 211 Global Real Estate Insights](https://public.tableau.com/views/FinalProject2_17661373430060/Dashboard1_2)
+- [Team 240 NYC Airbnb: Where Should a New Host List?](https://public.tableau.com/views/Groupprojectfinal/Dashboard1)
+- [Team 280 Airbnb Market Evolution, 2020–2023](https://public.tableau.com/views/Final_Project_DataViz/Cover)
+- [Team 282 Airbnb Across Europe: Prices and Guest Experience](https://public.tableau.com/shared/PX8QCPH5H)
+- [Team 291 What Drives Airbnb Prices?](https://public.tableau.com/views/Airbnb_Puruideng_XiaotingYu_17839151419060/1)
+- [Team 297 NYC Airbnb Market Analysis](https://public.tableau.com/views/NYCAirbnbMarketAnalysis_17843463168520/Introduction)
 
 
 **Consumer Products & Market Trends**
@@ -147,6 +212,16 @@
 - [Team 105 Coffee Distribution](https://public.tableau.com/app/profile/yuwen.li4086/viz/Group105_CoffeeDistributionAcross94Countries/CoffeeDistributionStory?publish=yes)
 - [Team 154 Car Sales Analysis](https://public.tableau.com/app/profile/shengyi.xu/viz/projectdv_17292012463960/Story1#1)
 - **[Team 163 Sephora](https://public.tableau.com/app/profile/jingxuan.jia6709/viz/SephoraProductsAnalysis/SephoraProductsAnalysis?publish=yes)**
+- [Team 173 Fashion Products: Price, Ratings, Color, and Size](https://public.tableau.com/views/FinalDashboards_17663609222330/Navigation)
+- [Team 189 Electric Vehicle Charging Stations in Connecticut](https://public.tableau.com/views/ElectricVehicleCharingPlan/Finalversion)
+- [Team 196 Vehicle Market Dynamics Analysis](https://public.tableau.com/views/Vehicle_Market_Dynamics_Analysis_196/Story1)
+- [Team 198 Toyota Used Car Market: Structure, Drivers, and Opportunities](https://public.tableau.com/views/Toyota_Used_Car/ToyotaUsedCarMarketStructureDriversandOpportunities)
+- [Team 205 Sneaker Market Analysis, 2017–2019](https://public.tableau.com/views/PROject_17662842529330/Story1)
+- [Team 227 Determinants of Used Car Prices and Sales](https://public.tableau.com/views/NewFinalproject_All1/DeterminantsofUsedCarPricesandSales)
+- [Team 229 Used Car Prices](https://public.tableau.com/views/car_price_jiayaoshutong1/Story1)
+- [Team 252 From Classic Cars to Modern Mobility: Car Models, 1899–2024](https://public.tableau.com/shared/S3TQMHG4H)
+- [Team 271 Insight into Coffee Quality](https://public.tableau.com/views/CoffeeQualityAnalysis_17842410665980/InsightintoCoffeeQualityAnalysis)
+- [Team 279 Powering the Road Ahead: The U.S. EV Market](https://public.tableau.com/views/Final_Project_Team_279/menu)
 
 
 **Sports & Gaming**
@@ -160,6 +235,17 @@
 - [Team 103 Pokemon with Stats](https://public.tableau.com/app/profile/yang.fan2879/viz/pokemoncomparison/Pokemon?publish=yes)
 - [Team 107 Olympic Swimming History](https://public.tableau.com/app/profile/ching.yi.hsu/viz/Team107DV/1912-2020OlympicSwimmingGamesAnalysis?publish=yes)
 - [Team 117 CSGO Analysis](https://public.tableau.com/app/profile/jiale.zhu4954/viz/CSGOAnalysis_FinalVersion/Story1)
+- [Team 182 Soccer Player Analysis](https://public.tableau.com/views/Group-182Soccerplayeranalysis/7-Menu)
+- [Team 190 Formula 1](https://public.tableau.com/views/_17663714854810/Formula1)
+- [Team 194 Pokémon: Types, Abilities, and Stats](https://public.tableau.com/views/Pokmon_17663659201460/Story1)
+- [Team 200 FIFA World Cup](https://public.tableau.com/views/FIFAWorldCup_17661942307040/Home)
+- [Team 209 NBA Performance Analysis](https://public.tableau.com/views/Team209-NBAPerformanceAnalysis/NBAPerformanceAnalysis)
+- [Team 221 NBA Player Data Analysis](https://public.tableau.com/views/DVFinalProject_03/Story)
+- [Team 241 Pokémon: What the Data Says About Winning](https://public.tableau.com/shared/XJ5MP7RFY)
+- [Team 254 European Soccer: What Makes a Team Successful?](https://public.tableau.com/views/visualizationfinalproject34/Homepage)
+- [Team 268 FIFA World Cup, 1970–2022](https://public.tableau.com/views/FIFA_17840709194250/1_Overview)
+- [Team 278 NBA Outliers: Breaking the Basketball Mold](https://public.tableau.com/views/NBA_Outliers_Breaking_the_Basketball_Mold/NBAOutliersOverview)
+- [Team 281 What Drives Winning and Upsets in Professional Tennis?](https://public.tableau.com/views/ATP_Tennis_FinalProject_ShilongWang_YuhaoLiu/HomePage)
 
 **Global Economy & Trade**
 - [Team 36	Investors in China Part 1](https://public.tableau.com/app/profile/yixin.du/viz/Investors_in_China/Top5FundsBasedonNumericIndices?publish=yes), 
@@ -180,6 +266,12 @@
 - [Team 139 Global Happiness](https://public.tableau.com/app/profile/lin.li5727/viz/DVFinalProject_team139/DVStory?publish=yes)
 - [Team 140 Fuel Exports](https://public.tableau.com/app/profile/louise.ju.yin.lee6833/viz/amazingprojectprefinal/HomePage?publish=yes)
 - [Team 144 Export of Goods and Services](https://public.tableau.com/app/profile/luna.liu/viz/da_17261484599280/Story1?publish=yes)
+- [Team 171 Global Billionaires: Industry, Location, and Wealth](https://public.tableau.com/views/GroupProject_17656694133580/Story1)
+- [Team 192 Global Energy Hegemony: Coal, Oil, and the World Map](https://public.tableau.com/views/Group_Project_17660945572620/1_1)
+- [Team 207 World Happiness Analysis](https://public.tableau.com/views/WorldHappinessAnalysis_17663634817880/Story2)
+- [Team 232 Technology Market Shares: China and Japan](https://public.tableau.com/views/Japan_vs_China/AcomparisonofmarketsharesoftechnologybetweenChinaandJapan)
+- [Team 250 Global Urban Living Costs](https://public.tableau.com/views/Finalhw_17844208284160/AnalysisofGlobalUrbanLivingCosts)
+- [Team 263 Global Happiness Explorer](https://public.tableau.com/views/Global_Happiness_Explorer_Final_17843457432500/03TheHappinessLab)
 
 **Customer Satisfaction & Business Analytics**
 - [Team 12 Airline Passenger Satisfaction Part 1](https://public.tableau.com/app/profile/zhihang.luo/viz/Team12-AirlinePassengerSatisfactionExploration/AirlinePassengerSatisfactionExploration?publish=yes), 
@@ -195,6 +287,17 @@
 - [Team 135 Customer Base Global Retail Bank](https://public.tableau.com/app/profile/rui.hong/viz/Team135-Customerbaseglobalretailbank/Dashboard6)
 - [Team 141 Superstore Sales Analysis](https://public.tableau.com/app/profile/helin.zhao/viz/Groupworkver1_00/Ver0_15?publish=yes)
 - [Team 147 Superstore Analysis](https://public.tableau.com/views/Group147Project1_17281814873700/Supermarket?:language=zh-CN&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- [Team 181 Shopping Behavior: Customer Demographics and Segments](https://public.tableau.com/views/ShoppingBehavior_17646017696310/ShoppingBehavior)
+- [Team 197 Hotel Booking Cancellations: Key Drivers and Risk Segments](https://public.tableau.com/views/pageall/Story1)
+- [Team 204 Customer Shopping Behavior](https://public.tableau.com/views/GroupProject_17660781783670/CustomerShoppingBehaviorDashboard)
+- [Team 208 Uber in India, 2024](https://public.tableau.com/views/Group208-UberDataAnalytics/Home)
+- [Team 223 Shopping Behavior Analysis](https://public.tableau.com/views/Team223ShoppingBehaviorAnalysis/ShoppingBehaviorAnalysis)
+- [Team 228 Boston Ride Demand: Time and Location](https://public.tableau.com/views/project-finalversion/DemandandTime)
+- [Team 230 Uber Rides in India](https://public.tableau.com/views/Uber_India_X4_Team_230/Uber)
+- [Team 248 Uber Ride Bookings: Demand, Cancellations, and Revenue](https://public.tableau.com/views/FinalProject-Group248/Story1)
+- [Team 274 Restaurant Performance on Uber Eats](https://public.tableau.com/shared/Q5QPWXRN4)
+- [Team 288 Marketing Campaign Performance](https://public.tableau.com/views/FinalProject_XiaorongYutong/ExcusiveOverview)
+- [Team 294 Hotel Booking Patterns](https://public.tableau.com/shared/49QNXPH6J)
 
 **Miscellaneous**
 - [Team 3	Google Play Store_Cleaned](https://public.tableau.com/app/profile/haowen.zhang5422/viz/GooglePlayStoreAnalysis_16903294438740/GooglePlayStoreAnalysis)
@@ -229,6 +332,18 @@
 - [Team 159 Household Income Data Analysis](https://public.tableau.com/app/profile/zixuan.wang5235/viz/DataVisualizationTeam159USHouseholdIncomeAnalysis/ImpactofLandAreaonIncomeandIncomeDisparity#1)
 - [Team 166 US Birth Data](https://public.tableau.com/views/Usbirthdatastory/Story1?:language=zh-CN&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - [Team 168 App Store Insight](https://public.tableau.com/views/Group168Groupwork/AppStoreInsights?:language=zh-CN&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- [Team 174 Global Spotify Top Songs, 2023–2025](https://public.tableau.com/views/GroupProjectDV8GL/Dashboard1)
+- [Team 176 Capital Bikeshare Analysis](https://public.tableau.com/views/Group176CapitalBikeshareAnalysis/Main)
+- [Michelin Excellence Around the World](https://public.tableau.com/views/MichelinExcellenceAroundtheWorld_17663556200510/GlobalOverview)
+- [Team 191 Global Analysis of Shark Attacks](https://public.tableau.com/views/group191_shark_attacks/GlobalAnalysisofSharkAttacks)
+- [Team 203 What Drives Song Popularity on Spotify?](https://public.tableau.com/views/FinalTableauProjectGroup203X3/Story1)
+- [Team 218 The World's Top Restaurants](https://public.tableau.com/views/KeMinXinjinWu/Story1)
+- [Team 219 Visualizing Music Trends Through Spotify](https://public.tableau.com/views/Group219-VisualizingMusicTrendsThroughSpotify/GlobalOverview)
+- [Team 234 Ski Resort Analysis](https://public.tableau.com/views/Final_Project_group234/Story1)
+- [Team 237 NYC Citi Bike Analysis, 2023](https://public.tableau.com/views/NYCCitibike2023Analysis/HomeDashboard)
+- [Team 245 Engine Sensor Data and Failure Risk Analysis](https://public.tableau.com/views/enginehealthriskanalysis_JiakaiChengXinShan/Home)
+- [Team 249 New York City Restaurant Hygiene Inspections](https://public.tableau.com/views/NewYorkCityRestaurantHygieneInspectionComprehensiveAnalysisStory2/NewYorkCityRestaurantHygieneInspectionComprehensiveAnalysisStory)
+- [Team 285 LOVOO Dating App: Users and Interactions](https://public.tableau.com/shared/D966P55X4)
 
 
 
